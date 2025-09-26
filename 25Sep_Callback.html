@@ -1,0 +1,16 @@
+<script>
+  //CallBack & Recursion
+  function printNumberUsingRecursionCallback(n, callback) {
+    if (n > 10) return; // base case
+
+    callback(n); // call the callback with current number
+
+    printNumberUsingRecursionCallback(n + 1, callback); // recursive call
+  }
+
+  // Example 1: Print numbers
+  printNumberUsingRecursionCallback(1, (num) => {
+    console.log(num);
+  });
+
+</script>

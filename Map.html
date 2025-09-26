@@ -1,0 +1,24 @@
+<script>
+  let user = new Map();
+
+  // set
+  user.set("name", "Bob");
+  user.set("age", 30);
+  user.set("isAdmin", true);
+
+  // get
+  console.log(user.get("name")); // "Bob"
+
+  // has
+  console.log(user.has("age")); // true
+
+  // delete
+  user.delete("isAdmin");
+
+  // size
+  console.log(user.size); // 2
+
+  // clear
+  user.clear();
+  console.log(user.size); // 0
+</script>

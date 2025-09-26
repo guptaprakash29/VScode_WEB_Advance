@@ -1,0 +1,83 @@
+<!-- <script>
+  let fruits = new Set();
+
+  // add
+  fruits.add("apple");
+  fruits.add("banana");
+  fruits.add("apple"); // ignored (duplicate)
+  console.log(fruits); // Set(2) {"apple", "banana"}
+
+  // has
+  console.log(fruits.has("apple")); // true
+  console.log(fruits.has("orange")); // false
+
+  // delete
+  fruits.delete("banana");
+  console.log(fruits); // Set(1) {"apple"}
+
+  // size
+  console.log(fruits.size); // 1
+
+  // clear
+  fruits.clear();
+  console.log(fruits); // Set(0) {}
+</script> -->
+
+<!-- <script>
+      5. Common Use Cases of Sets
+
+  Remove duplicates from an array
+
+  let nums = [1, 2, 2, 3, 4, 4];
+  let uniqueNums = [...new Set(nums)];
+  console.log(uniqueNums); // [1, 2, 3, 4]
+
+
+  Check if an element exists
+
+  let ids = new Set([101, 102, 103]);
+  console.log(ids.has(102)); // true
+
+
+  Finding intersection of arrays
+
+  let setA = new Set([1, 2, 3]);
+  let setB = new Set([2, 3, 4]);
+
+  let intersection = [...setA].filter(x => setB.has(x));
+  console.log(intersection); // [2, 3]
+
+
+  Union of arrays
+
+  let union = new Set([...setA, ...setB]);
+  console.log(union); // Set {1, 2, 3, 4}
+</script> -->
+
+<!-- <script>
+  var map = new Map([
+    [1, "one"],
+    ["f_name", "Prakash"],
+    ["num_array", [1, 2, 3, 4, 5]],
+  ]);
+  //   keys() → iterate only keys 
+
+  for (let key of map.keys()) {
+    console.log("Key:", key);
+  }
+  // values() → iterate only values
+  for (let value of map.values()) {
+    console.log("Value:", value);
+  }
+  // entries() → iterate key-value pairs explicitly
+  for (let [key, value] of map.entries()) {
+    console.log("Entry:", key, value);
+  }
+</script> -->
+
+•
+<script>
+"use strict";
+console.log(this); // undefined
+
+</script>

@@ -1,0 +1,49 @@
+<script>
+  console.log("Task 1");
+
+  function doWork() {
+    for (let i = 0; i < 3; i++) {
+      console.log("Working... " + i);
+    }
+  }
+
+  doWork();
+  console.log("Task 2"); //Task 2 only executes after doWork() is finished.
+
+  console.log("Task 1");
+
+  setTimeout(() => {
+    console.log("Work finished!");
+  }, 2000); // runs after 2 seconds
+
+  console.log("Task 2");
+
+  console.log("Task 1");
+
+  new Promise((resolve) => {
+    setTimeout(() => {
+      resolve("Work finished!");
+    }, 2000);
+  }).then((message) => console.log(message));
+
+  console.log("Task 2");
+
+
+  
+  function doWork() {
+    return new Promise((resolve) => {
+      setTimeout(() => {
+        resolve("Work finished!");
+      }, 2000);
+    });
+  }
+
+  async function run() {
+    console.log("Task 1");
+    let result = await doWork(); // waits here
+    console.log(result);
+    console.log("Task 2");
+  }
+
+  run();
+</script>

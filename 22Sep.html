@@ -1,0 +1,30 @@
+<script>// Example: Using setTimeout and clearTimeout
+
+let timeoutId;
+
+// Function to start a timeout
+function startTimeout() {
+  console.log("Timer started... Message will show in 5 seconds.");
+
+  // setTimeout returns an ID
+  timeoutId = setTimeout(() => {
+    console.log("⏰ Time’s up! This message appeared after 5 seconds.");
+  }, 5000);
+}
+
+// Function to cancel the timeout
+function cancelTimeout() {
+  if (timeoutId) {
+    clearTimeout(timeoutId);
+    console.log("❌ Timer canceled before it could finish.");
+  } else {
+    console.log("No active timer to cancel.");
+  }
+}
+
+// Start the timer
+startTimeout();
+
+// Cancel it after 2 seconds
+setTimeout(cancelTimeout, 2000);
+</script>

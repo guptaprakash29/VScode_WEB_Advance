@@ -1,0 +1,33 @@
+<script>
+  /*Symbol
+In JavaScript, Symbol is a Primitive DataType
+It is used to create Unique Identifiers
+dataType variableName= literal (Values)
+
+*/
+
+  let Role = Symbol("this person secertly doing");
+  let id = Symbol("Employe ID");
+  const obj1 = {
+    Name: "Prakash",
+    Age: 25,
+    [id]: "3fg212g3",
+  };
+  console.log(obj1);
+  obj1[Role] = "Developer";
+
+  console.log(obj1);
+  for (var key in obj1) {
+    console.log(obj1[key]);
+  }
+  let sym1 = Symbol.for("id");
+  let sym2 = Symbol.for("id");
+
+  console.log(sym1 === sym2); // true (shared symbol)
+  function sum(arr) {
+    if (arr.length === 0) return 0; // base case
+    return arr[0] + sum(arr.slice(1)); // recursive case
+  }
+
+  console.log(sum([1, 2, 3, 4])); // 10
+</script>

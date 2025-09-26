@@ -1,0 +1,59 @@
+<script>
+  // // 1. From Array of key–value pairs
+  // var map = new Map([
+  //   [1, "one"],
+  //   ["f_name", "Prakash"],
+  //   ["num_array", [1, 2, 3, 4, 5]],
+  // ]);
+
+  // // 2.Create an Empty Map and Using set() method
+  // const userMap = new Map();
+  // userMap.set("id", 101);
+  // userMap.set("role", "Admin");
+  // console.log(userMap); // Map(2) { 'id' => 101, 'role' => 'Admin' }
+
+  // 3.From Another Set
+
+  let obj = {
+    "first-name": "John",
+    ag2_e: 30,
+    "city name": "New York",
+    rolwe: "value",
+  };
+  console.log(obj);
+
+  const map1 = new Map([
+    ["name", "Alice"],
+    ["name1", "Alice"],
+    ["age", 25],
+    [ro - lwe, "Admin"],
+  ]);
+  const map2 = new Map(map1); // Create a new Map from another Map
+
+  console.log(map2);
+  // Map(3) { 'name' => 'Alice', 'age' => 25, 'role' => 'Admin' }
+
+  const obj = {};
+  obj[1] = "one"; // number key → converted to "1"
+  obj[{ x: 1 }] = "object"; // object key → converted to "[object Object]"
+
+  console.log(obj);
+  // { '1': 'one', '[object Object]': 'object' }
+
+  console.log(Object.keys(obj)); // [ '1', '[object Object]' ]
+
+const map = new Map();
+map.set(1, "one");            // number as key
+map.set("1", "string one");   // string as key
+map.set({x:1}, "object");     // object as key
+map.set(function(){}, "fn");  // function as key
+
+console.log(map);
+// Map(4) {
+//   1 => 'one',
+//   '1' => 'string one',
+//   { x: 1 } => 'object',
+//   [Function] => 'fn'
+// }
+
+</script>

@@ -1,0 +1,12 @@
+<script>
+  function greet() {
+    console.log("Hello, " + this.name);
+  }
+
+  const person = { name: "Alice" };
+
+  greet.call(person); // Hello, Alice
+  greet.apply(person); // Hello, Alice
+  const boundGreet = greet.bind(person);
+  boundGreet(); // Hello, Alice
+</script>

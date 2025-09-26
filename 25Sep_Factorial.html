@@ -1,0 +1,44 @@
+<script>
+  // Sum of Array Elements (Iterative)
+  function sumArrayIterative(arr, n) {
+    // Calculate sum
+    let sum = 0;
+    for (let i = 0; i < n; i++) {
+      sum += arr[i];
+    }
+
+    return sum;
+  }
+
+  // Sum of Array Elements (Recursion)
+  function sumArrayRecursive(arr, n) {
+    if (n === 0) {
+      return 0; // base case
+    } else {
+      return arr[n - 1] + sumArrayRecursive(arr, n - 1); // recursive case
+    }
+  }
+
+  function runSumArrayRecursive() {
+    const n = parseInt(prompt("Enter the number of elements: "), 10);
+    let arr = [];
+
+    // Input elements
+    for (let i = 0; i < n; i++) {
+      /* parseInt(string, radix) → converts a string to an integer using the specified base.
+        If you pass 10, it means decimal (base-10), which is what we normally use for numbers.*/
+      arr[i] = parseInt(prompt(`Enter element ${i + 1}: `), 10);
+    }
+
+    // const sum = sumArrayRecursive(arr, n);
+    // console.log("Sum of array elements: " + sum);
+    const sum1 = sumArrayIterative(arr, n);
+    console.log("Sum of array elements: " + sum1);
+  }
+  runSumArrayRecursive();
+
+  // Run functions
+  // Uncomment one of these to test
+  // sumArrayIterative();
+  // runSumArrayRecursive();
+</script>
